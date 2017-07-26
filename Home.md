@@ -17,11 +17,6 @@ Install:
 git init --bare $HOME/.dotfiles
 alias dotfiles='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
 dotfiles remote add origin git@github.com:meis/dotfiles.git
-dotfiles branch --set-upstream-to=origin/master master
-dotfiles pull
-
-dotfiles branch --set-upstream-to=origin/master master
-dotfiles submodule add https://github.com/junegunn/vim-plug.git vim-plug/
-dotfiles submodule init
-dotfiles submodule update
+dotfiles pull origin master
+dotfiles config --local status.showUntrackedFiles no
 ```
