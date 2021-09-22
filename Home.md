@@ -18,5 +18,6 @@ git init --bare $HOME/.dotfiles
 alias dotfiles='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
 dotfiles remote add origin git@github.com:meis/dotfiles.git
 dotfiles pull origin master
-dotfiles config --local status.showUntrackedFiles nodotfiles branch --set-upstream-to=origin/master
+dotfiles config --local status.showUntrackedFiles no
+dotfiles branch --set-upstream-to=origin/master
 ```
